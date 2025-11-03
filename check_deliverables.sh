@@ -1,0 +1,30 @@
+#!/bin/bash
+
+echo "================================"
+echo "EXERCISE A DELIVERABLES CHECKLIST"
+echo "================================"
+echo ""
+
+echo "✓ COMPLETED:"
+echo "  ✓ API Key configured"
+echo "  ✓ Address 1 analyzed"
+echo "  ✓ CSVs generated"
+echo ""
+
+echo "⚠️  TODO:"
+echo "  [ ] Analyze Address 2"
+echo "  [ ] Take 6+ screenshots (3 per address)"
+echo "  [ ] Archive pages on web.archive.org"
+echo "  [ ] Document archive URLs"
+echo "  [ ] Generate hash manifests"
+echo "  [ ] Write 1-page report with 8-12 sentence explanation"
+echo "  [ ] List top 5 approvals with scaled amounts"
+echo "  [ ] List top 10 counterparties"
+echo "  [ ] Identify service touchpoints"
+echo ""
+
+echo "File Structure:"
+ls -la 01_intake/ 2>/dev/null || echo "  ⚠️  01_intake/ empty"
+ls -la 02_preservation/ 2>/dev/null || echo "  ⚠️  02_preservation/ needs screenshots"
+ls -la 03_analysis/*.csv 2>/dev/null | wc -l | xargs echo "  03_analysis/ CSV files:"
+ls -la 04_reporting/ 2>/dev/null || echo "  ⚠️  04_reporting/ needs final report"

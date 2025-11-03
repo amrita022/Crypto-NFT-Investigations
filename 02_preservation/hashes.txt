@@ -1,0 +1,18 @@
+Hash Manifest Generated: 2025-11-03T06:43:39Z
+================================================================================
+
+File: EXERCISEA_ftx-drainer-tokens_20251103T062745Z.png
+SHA-256: 57bf4ff9320ce7f77f9d33cd307f8444e3f08776ce1fd2ec392edcd7cec4700e
+Size: 792015 bytes
+Modified: 2025-11-03T12:00:03Z
+--------------------------------------------------------------------------------
+File: EXERCISEA_ftx-drainer-internal_20251103T062810Z.png
+SHA-256: dc210f50bd798cc7bfbb5c2da12d75d5f67912a0cd22056bed0c1a3e3eabc54b
+Size: 927028 bytes
+Modified: 2025-11-03T12:00:13Z
+--------------------------------------------------------------------------------
+File: EXERCISEA_ftx-drainer-overview_20251103T062720Z.png
+SHA-256: a50ee1a9ac53145160a048e4dea76872a07951643dc8e566ad3a9d1b01fded02
+Size: 850133 bytes
+Modified: 2025-11-03T11:59:47Z
+--------------------------------------------------------------------------------
